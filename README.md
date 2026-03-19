@@ -67,7 +67,7 @@ This project was developed collaboratively by both team members, including:
 
 ## Demo Video
 
-![DEMO](https://drive.google.com/file/d/1iji2zgK_q7ZMIRhbOcuplZ-iIt9bmrTb/view?usp=drive_link)
+https://drive.google.com/file/d/1iji2zgK_q7ZMIRhbOcuplZ-iIt9bmrTb/view?usp=drive_link
 
 
 ## License
