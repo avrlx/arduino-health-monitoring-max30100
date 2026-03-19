@@ -21,11 +21,15 @@ This project is a health monitoring system built using Arduino Uno and the MAX30
 
 ## Circuit Diagram
 
-(Add your circuit diagram image here)
+
+![PULSE OXIMETER](https://github.com/user-attachments/assets/7a43782b-6863-4b7b-b957-33d9d2b83b0d)
+
 
 ## Project Images
 
-(Add your project images here)
+![Before Reading](https://github.com/user-attachments/assets/2eec4dd8-8b60-4795-a71b-32aab301b093)
+![After Reading](https://github.com/user-attachments/assets/c6696f8c-d526-47ca-94c7-9e920d330d01)
+
 
 ## Working
 
@@ -33,11 +37,7 @@ The MAX30100 sensor detects pulse and oxygen saturation levels using infrared an
 
 ## Code
 
-The main Arduino code is available in:
-
-```
-/code/main.ino
-```
+The main Arduino code is available in: main.ino
 
 ## Output
 
@@ -46,7 +46,7 @@ The main Arduino code is available in:
 
 ## Team Members
 
-* Aviral
+* Aviral Singh 
 * Aviral Pandey
 
 ## Contributions
@@ -67,7 +67,8 @@ This project was developed collaboratively by both team members, including:
 
 ## Demo Video
 
-(Add your video link here)
+![DEMO](https://drive.google.com/file/d/1iji2zgK_q7ZMIRhbOcuplZ-iIt9bmrTb/view?usp=drive_link)
+
 
 ## License
 
